@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0d1022; color: #fff8da; font-family: monospace; }
+#stage { height: 100dvh; position: relative; display: grid; place-items: center; overflow: hidden; }
+#game { position: relative; aspect-ratio: 400/224; width: min(100vw, 178.5714dvh); }
+#game canvas { display: block; width: 100% !important; height: 100% !important; image-rendering: pixelated; }
+#loading { position:absolute; z-index:2; padding: 1em; background:#171633; font: bold 18px monospace; }
+#study { position:absolute; inset:0; z-index:3; }
+#choices { position:absolute; inset:0; pointer-events:none; }
+#choices button {
+  position:absolute; cursor:pointer; pointer-events:auto; margin:0; padding:0;
+  border:0; background:transparent; color:transparent; font-size:0;
+}
+#choices button:focus-visible { outline:2px solid #ffec87; }
+[hidden] { display:none !important; }

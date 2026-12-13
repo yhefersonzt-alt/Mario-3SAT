@@ -1,0 +1,7 @@
+
+[1/4] tests\e2e\training.spec.ts:11:3 › Menú, ayuda y controles a 1366×768
+  1) tests\e2e\training.spec.ts:11:3 › Menú, ayuda y controles a 1366×768 ──────────────────────────
+
+    Test timeout of 15000ms exceeded while setting up "page".
+[30268:37652:1212/215303.138:ERROR:content\browser\gpu\gpu_process_host.cc:1089] GPU process exited unexpectedly: exit_code=-1073741790
+[30268:37652:1212/215303.139:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:406] GPU process isn't usable. Goodbye.
